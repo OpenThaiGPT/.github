@@ -1,7 +1,7 @@
 <!--
   Source of github.com/OpenThaiGPT/.github → profile/README.md (shown at the top of
   github.com/OpenThaiGPT). Keep it in step with the live openthai.ai homepage: the same
-  models, wording and links. Last synced with openthai.ai on 6 Dec 2026.
+  models, wording and links. Last synced with openthai.ai on 6 Dec 2026, 13:20 Bangkok (image 20261206-asr-bolt).
 -->
 
 <div align="center">
@@ -24,8 +24,8 @@
 
 ---
 
-Every OpenThai model is published with open weights, free to download, and commercial use
-is allowed under each model's licence.
+Every OpenThai model is published with open weights, free to download for research and for
+commercial use under each model's licence. No API bill.
 
 ```bash
 ollama run openthai/openthai2.0-qwen3.8-27b
@@ -36,17 +36,23 @@ anything? [Chat with OpenThai 2.0 in your browser](https://chinda3.iapp.co.th), 
 
 ## Use these today
 
-The models we actively maintain.
+The models we actively maintain. Most can be tried in a browser or through an API first.
 
 | | Model | Size | Best for | Get it |
 |---|---|---|---|---|
 | 🚀 | [**OpenThai 2.0**](https://openthai.ai/en/openthai2p0) | 27B | Thai chat, Thai documents and handwriting, agents and tool use | [🤗](https://huggingface.co/iapp/openthai2.0-qwen3.8-27b) · [Ollama](https://ollama.com/openthai/openthai2.0-qwen3.8-27b) · [chat](https://chinda3.iapp.co.th) |
 | ⚖️ | [**OpenThai 2.0 Legal**](https://openthai.ai/en/openthai2p0-legal) | 30B MoE (~3B active) | Thai law: answers with the exact law name and section number as JSON, ready for RAG | [🤗](https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b) · [Ollama](https://ollama.com/openthai/openthai-2.0-legal) · [try](https://iapp.co.th/openmodels/openthai2p0-legal) |
+| ⚡ | [**OpenThai 2.1 Bolt 74B-A9B**](https://openthai.ai/en/openthai2p1-bolt) | 74B (9B active) | Thai chat that reads images and calls tools; weights as BF16, FP8, NVFP4 and GGUF | [🤗](https://huggingface.co/iapp/OpenThai2.1-Nemotron-3.5-Bolt-74B-A9B) |
+| ⚡ | [**OpenThai 2.1 Bolt E4B**](https://openthai.ai/en/openthai2p1-bolt) | 8B (4B effective) | Thai on your own computer: a 5.30 GB GGUF for llama.cpp that calls tools | [🤗](https://huggingface.co/iapp/OpenThai2.1-Nemotron-3.5-Bolt-E4B) |
 | 🎯 | [**OpenThai-SystemOne**](https://openthai.ai/en/openthai-systemone) | 0.8B | Typed answers with a confidence score in one pass: classification, sentiment, agent actions | [🤗](https://huggingface.co/iapp/OpenThai-SystemOne) · [code](https://github.com/iapp-technology/openthai-systemone) · [try](https://iapp.co.th/docs/llm/openthai-systemone) |
 | 📄 | [**OpenThai 2.2 OCR Markdown**](https://openthai.ai/en/openthai2p2-ocr#ocr-markdown) | 0.6B | Thai document pages and phone photos to Markdown; tables stay tables | [🤗](https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127) · [API](https://iapp.co.th/docs/ocr/document-markdown) |
 | 🔤 | [**OpenThai 2.2 OCR Text**](https://openthai.ai/en/openthai2p2-ocr#ocr-text) | 8 MB | Thai OCR on a CPU, offline, no GPU | [🤗](https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127) · [API](https://iapp.co.th/docs/ocr/document) |
-| 🎙️ | [**OpenThai 2.0 ASR Streaming**](https://openthai.ai/en/openthai2p0-asr-streaming) | 0.64B | Thai speech to text while people are still talking, 80–1120 ms behind the voice | [🤗](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202/tree/v2.0) · [API](https://iapp.co.th/docs/speech/speech-to-text/realtime) |
+| 🎙️ | [**OpenThai 2.1 ASR Streaming**](https://openthai.ai/en/openthai2p1-asr-streaming) | 0.64B | Thai speech to text while people are still talking, 80–1120 ms behind the voice; more English words in Latin letters | [🤗](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202) · [API (runs 2.0)](https://iapp.co.th/docs/speech/speech-to-text/realtime) |
+| 🎧 | [**OpenThai 2.1 ASR Edge**](https://openthai.ai/en/openthai2p1-asr-edge) | 33M · 133 MB | Thai speech to text for recordings on a CPU, no GPU; understands the Isan dialect | [🤗](https://huggingface.co/iapp/OpenThai2.1-ASR-Edge-20261205) |
 | 🧩 | [**OpenThai 2.0 NLP Core Lite**](https://openthai.ai/en/openthai2p0-nlp-core-lite) | 26.5M | All core Thai NLP on one CPU thread: sentences, words, POS tags, named entities, parse trees | [PyPI](https://pypi.org/project/openthai2-0-nlp-core-lite/) |
+
+ASR Streaming 2.1 and ASR Edge are under the OpenThai Community License: free commercial use
+for organisations earning USD 10 million a year or less.
 
 **Earlier generations**, still downloadable and still in real use:
 [OpenThaiGPT 1.6 72B](https://huggingface.co/openthaigpt/openthaigpt-1.6-72b-instruct) ·
