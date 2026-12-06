@@ -1,78 +1,105 @@
 <!--
-  Publish to a new public repo named `.github` in the OpenThaiGPT org, at the path
-  `profile/README.md`. GitHub renders it at the top of github.com/OpenThaiGPT.
-
-  Right now the org page shows a list of repos, most last touched in 2024. A visitor's
-  first impression is "abandoned project." This file replaces that impression with
-  "active project, here is what to use."
+  Source of github.com/OpenThaiGPT/.github → profile/README.md (shown at the top of
+  github.com/OpenThaiGPT). Keep it in step with the live openthai.ai homepage: the same
+  models, wording and links. Last synced with openthai.ai on 6 Dec 2026.
 -->
 
 <div align="center">
 
-<img src="https://openthai.aieat.or.th/img/openthai-logo-full.png" alt="OpenThai" width="180">
+<img src="https://openthai.ai/img/openthai-logo-white.png" alt="OpenThai" width="200">
 
 # OpenThai
 
-**Free, open-weight Thai large language models.**
+**Open-weight Thai language models you can download and run yourself.**
 
-[![Website](https://img.shields.io/badge/website-openthai.aieat.or.th-2563eb)](https://openthai.aieat.or.th)
+*AI that understands Thai, and belongs to everyone. Formerly OpenThaiGPT.*
+
+[![Website](https://img.shields.io/badge/website-openthai.ai-2563eb)](https://openthai.ai/en/)
+[![Leaderboard](https://img.shields.io/badge/Thai_AI-leaderboard-0f766e)](https://openthai.ai/en/leaderboard/)
 [![Hugging Face](https://img.shields.io/badge/🤗-models-yellow)](https://huggingface.co/openthaigpt)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2)](https://discord.gg/7KDdKkBGUs)
-[![arXiv](https://img.shields.io/badge/arXiv-2504.01789-b31b1b)](https://arxiv.org/abs/2504.01789)
-
-*formerly OpenThaiGPT*
+[![Ollama](https://img.shields.io/badge/Ollama-openthai-black)](https://ollama.com/openthai)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2)](https://discord.gg/ckf7xScbJ8)
 
 </div>
 
 ---
 
-Thai is spoken by 70 million people and served by almost no open models. OpenThai builds
-them — trained on Thai data, evaluated on Thai benchmarks, released open-weight so that
-Thai organisations can run them on their own hardware and keep Thai data in Thailand.
-
-Run by the **Artificial Intelligence Entrepreneur Association of Thailand (AIEAT)** with
-**iApp Technology** and a community of volunteer researchers. A contributing member of
-Thailand's national **ThaiLLM** initiative.
-
-## Models
-
-| Model | Size | Best for | Links |
-|---|---|---|---|
-| **OpenThai 2.0 Legal** | 30B MoE (~3B active) | Thai law, statute citation, legal RAG | [🤗](https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b) · [demo](https://iapp.co.th/openmodels/openthai2p0-legal) · [announcement](https://openthai.aieat.or.th/openthai2p0-legal) |
-| **OpenThaiGPT R1** | 32B | Reasoning, maths, logic, code in Thai | [🤗](https://huggingface.co/openthaigpt/openthaigpt-r1-32b-instruct) · [paper](https://arxiv.org/abs/2504.01789) |
-| **OpenThaiGPT 1.6** | 72B | General Thai chat and coding | [🤗](https://huggingface.co/openthaigpt/openthaigpt-1.6-72b-instruct) · [paper](https://arxiv.org/abs/2504.01789) |
-| **OpenThaiGPT 1.5** | 7B / 14B / 72B | Smaller hardware budgets | [🤗](https://huggingface.co/openthaigpt) · [paper](https://arxiv.org/abs/2411.07238) |
+Every OpenThai model is published with open weights, free to download, and commercial use
+is allowed under each model's licence.
 
 ```bash
-# coming soon — see openthai.aieat.or.th for status
-ollama run openthai/openthai-r1-32b
+ollama run openthai/openthai2.0-qwen3.8-27b
 ```
+
+Requires [Ollama](https://ollama.com), free on Windows, macOS and Linux. Don't want to install
+anything? [Chat with OpenThai 2.0 in your browser](https://chinda3.iapp.co.th), free.
+
+## Use these today
+
+The models we actively maintain.
+
+| | Model | Size | Best for | Get it |
+|---|---|---|---|---|
+| 🚀 | [**OpenThai 2.0**](https://openthai.ai/en/openthai2p0) | 27B | Thai chat, Thai documents and handwriting, agents and tool use | [🤗](https://huggingface.co/iapp/openthai2.0-qwen3.8-27b) · [Ollama](https://ollama.com/openthai/openthai2.0-qwen3.8-27b) · [chat](https://chinda3.iapp.co.th) |
+| ⚖️ | [**OpenThai 2.0 Legal**](https://openthai.ai/en/openthai2p0-legal) | 30B MoE (~3B active) | Thai law: answers with the exact law name and section number as JSON, ready for RAG | [🤗](https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b) · [Ollama](https://ollama.com/openthai/openthai-2.0-legal) · [try](https://iapp.co.th/openmodels/openthai2p0-legal) |
+| 🎯 | [**OpenThai-SystemOne**](https://openthai.ai/en/openthai-systemone) | 0.8B | Typed answers with a confidence score in one pass: classification, sentiment, agent actions | [🤗](https://huggingface.co/iapp/OpenThai-SystemOne) · [code](https://github.com/iapp-technology/openthai-systemone) · [try](https://iapp.co.th/docs/llm/openthai-systemone) |
+| 📄 | [**OpenThai 2.2 OCR Markdown**](https://openthai.ai/en/openthai2p2-ocr#ocr-markdown) | 0.6B | Thai document pages and phone photos to Markdown; tables stay tables | [🤗](https://huggingface.co/iapp/OpenThai2.2-OCR-Markdown-20261127) · [API](https://iapp.co.th/docs/ocr/document-markdown) |
+| 🔤 | [**OpenThai 2.2 OCR Text**](https://openthai.ai/en/openthai2p2-ocr#ocr-text) | 8 MB | Thai OCR on a CPU, offline, no GPU | [🤗](https://huggingface.co/iapp/OpenThai2.2-OCR-Text-20261127) · [API](https://iapp.co.th/docs/ocr/document) |
+| 🎙️ | [**OpenThai 2.0 ASR Streaming**](https://openthai.ai/en/openthai2p0-asr-streaming) | 0.64B | Thai speech to text while people are still talking, 80–1120 ms behind the voice | [🤗](https://huggingface.co/iapp/OpenThai2.1-ASR-Streaming-20261202/tree/v2.0) · [API](https://iapp.co.th/docs/speech/speech-to-text/realtime) |
+| 🧩 | [**OpenThai 2.0 NLP Core Lite**](https://openthai.ai/en/openthai2p0-nlp-core-lite) | 26.5M | All core Thai NLP on one CPU thread: sentences, words, POS tags, named entities, parse trees | [PyPI](https://pypi.org/project/openthai2-0-nlp-core-lite/) |
+
+**Earlier generations**, still downloadable and still in real use:
+[OpenThaiGPT 1.6 72B](https://huggingface.co/openthaigpt/openthaigpt-1.6-72b-instruct) ·
+[OpenThaiGPT R1 32B](https://huggingface.co/openthaigpt/openthaigpt-r1-32b-instruct) ·
+[OpenThaiGPT 1.5 7B / 14B / 72B](https://huggingface.co/openthaigpt/openthaigpt1.5-7b-instruct) ·
+[OpenThaiGPT 1.0 7B / 13B / 70B](https://huggingface.co/openthaigpt/openthaigpt-1.0.0-7b-chat)
+
+How they compare with other Thai models, task by task and with sources:
+[openthai.ai/leaderboard](https://openthai.ai/en/leaderboard/).
+
+## Who runs OpenThai
+
+Government agencies, companies and developers use these models in production, each listed
+with a link you can check: [openthai.ai/usecases](https://openthai.ai/en/usecases).
+Built something on OpenThai? [Add it here](https://github.com/OpenThaiGPT/usecases/issues/new/choose),
+and apps on OpenThai OCR or ASR get a badge at [openthai.ai/powered-by](https://openthai.ai/en/powered-by).
 
 ## Repositories
 
 | Repo | What it is |
 |---|---|
-| [**openthairag**](https://github.com/OpenThaiGPT/openthairag) | Thai-native RAG framework — vector DB + retrieval + OpenThai models |
-| [**openthaigpt_eval**](https://github.com/OpenThaiGPT/openthaigpt_eval) | Thai LLM evaluation harness (OpenThaiEval) |
-| [**openthaigpt-pretraining**](https://github.com/OpenThaiGPT/openthaigpt-pretraining) | Continued-pretraining pipeline |
-| [**openthaigpt-finetune**](https://github.com/OpenThaiGPT/openthaigpt-finetune) | Fine-tuning recipes |
+| [**usecases**](https://github.com/OpenThaiGPT/usecases) | Submit what you built with OpenThai, listed on openthai.ai |
+| [**openthairag**](https://github.com/OpenThaiGPT/openthairag) | Thai retrieval-augmented generation (RAG) framework: vector database, retrieval and an OpenThai model ([guide](https://openthai.ai/en/openthairag)) |
+| [**openthaigpt_eval**](https://github.com/OpenThaiGPT/openthaigpt_eval) | Thai LLM evaluation sets (OpenThaiEval) |
+| [**openthaigpt1.5_api_examples**](https://github.com/OpenThaiGPT/openthaigpt1.5_api_examples) | API examples for OpenThaiGPT 1.5 |
 
-Repos marked `[archived]` are kept for the historical record and are not maintained.
+The newer models' code lives with their weights on Hugging Face, and SystemOne's at
+[iapp-technology/openthai-systemone](https://github.com/iapp-technology/openthai-systemone).
+Repositories last updated in 2023 and 2024 are kept for the record.
 
 ## Papers
 
-- [OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning LLMs](https://arxiv.org/abs/2504.01789) (2025)
-- [OpenThaiGPT 1.5: A Thai-Centric Open Source LLM](https://arxiv.org/abs/2411.07238) (2024) — also in [Springer LNCS](https://link.springer.com/chapter/10.1007/978-3-031-97144-0_19)
+- [OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models](https://arxiv.org/abs/2504.01789) (2025)
+- [OpenThaiGPT 1.5: A Thai-Centric Open Source Large Language Model](https://arxiv.org/abs/2411.07238) (2024) · [Springer LNCS](https://link.springer.com/chapter/10.1007/978-3-031-97144-0_19)
 
-## Contributing
+## Join the community
 
-We need help with Thai evaluation data, domain fine-tunes (medical, government,
-education), and inference tooling. Start in [Discord](https://discord.gg/7KDdKkBGUs) or
-open an issue.
+More than 360 people who use and build OpenThai talk on [Discord](https://discord.gg/ckf7xScbJ8):
+a help forum, a channel for every model (LLM · Legal · SystemOne · OCR · ASR · NLP Core), and
+release alerts. There is also a [Facebook group](https://web.facebook.com/groups/openthaigpt).
+Want to help build it? [Volunteer with us](https://openthai.ai/en/join-us).
 
-## Contact
+## Who builds this
 
-[openthai.aieat.or.th](https://openthai.aieat.or.th) ·
-[Discord](https://discord.gg/7KDdKkBGUs) ·
-[Facebook group](https://web.facebook.com/groups/openthaigpt) ·
-kobkrit@aieat.or.th
+OpenThai (formerly OpenThaiGPT) is developed by iApp and launched with AIEAT (the AI
+Entrepreneur Association of Thailand), with a community of volunteer developers, on GPUs
+donated by Siam AI Cloud and research funding from PMUC.
+[Contact us](https://openthai.ai/en/contact).
+
+---
+
+<div align="center">
+
+*OpenThai (formerly OpenThaiGPT) · Developed by iApp, launched with AIEAT · [openthai.ai](https://openthai.ai/en/)*
+
+</div>
